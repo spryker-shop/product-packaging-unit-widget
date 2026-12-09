@@ -16,6 +16,7 @@
     amountSalesUnit: data.node.amountSalesUnit | default(null),
     images: data.node.images | default([]),
     countOfDecimalsInAmount: data.node.countOfDecimalsInAmount | default(10),
+    customerItemNumber: null,
 } %}
 
 {% block body %}
@@ -74,6 +75,14 @@
                                 {% endblock %}
                             {% endblock %}
                         </div>
+                    {% endblock %}
+
+                    {% block customerItemNumber %}
+                        {% include molecule('customer-item-number', 'ProductExperienceManagement') ignore missing with {
+                            data: {
+                                customerItemNumber: data.customerItemNumber,
+                            },
+                        } only %}
                     {% endblock %}
 
                     {% block quantity %}

@@ -22,6 +22,7 @@
         "spryker/code-sniffer": "*"
     },
     "suggest": {
+        "spryker-feature/product-experience-management": "If you want to show the customer item number (the customer-item-number molecule) in the summary node molecules.",
         "spryker-shop/cart-page": "Widgets are available for this module.",
         "spryker-shop/checkout-page": "Widgets are available for this module.",
         "spryker-shop/customer-page": "Widgets are available for this module.",
